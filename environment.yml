@@ -1,0 +1,9 @@
+name: cgvis-lab3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.*
+  - pandas=2.2
+  - matplotlib=3.10
+  - ipykernel  # para rodar o notebook localmente (VS Code / Jupyter)
